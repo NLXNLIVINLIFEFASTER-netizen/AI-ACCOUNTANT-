@@ -1,0 +1,9 @@
+main.py
+requirements.txt
+README.md
+Dockerfile
+.env.example
+system_prompt.txt
+schema.sql
+sample_data.json
+static/dashboard.html
